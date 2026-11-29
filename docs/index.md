@@ -4,7 +4,7 @@ title: "AI 资讯博客 - 今日更新"
 
 # AI 资讯博客
 
-> ✅ **2026-11-28** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
+> ✅ **2026-11-29** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
 > 
 > 每日自动更新，聚合 AI 领域重要资讯。
 
@@ -13,73 +13,73 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 今日要点
 
-- 人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了（量子位 QbitAI）
-- 全国首批首家！商汤大装置获Token工厂智算能力最高评级（量子位 QbitAI）
-- 韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名（量子位 QbitAI）
-- DeepSeek APP突然更新账单，网友：要收费了？（量子位 QbitAI）
-- 刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑（量子位 QbitAI）
-- 钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间（量子位 QbitAI）
-- 蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准（量子位 QbitAI）
-- 20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩（量子位 QbitAI）
+- 机器人也有“三折叠”了！明年量产进家庭（量子位 QbitAI）
+- 98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26（量子位 QbitAI）
+- 审稿人匿名的时代结束了！Claude一句话就能找出谁是谁（量子位 QbitAI）
+- 刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错（量子位 QbitAI）
+- 200亿美元…史上最贵AI自媒体（量子位 QbitAI）
+- 谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则（量子位 QbitAI）
+- 刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开（量子位 QbitAI）
+- xAI联创张国栋戴自航创业，90天搓出互联网时光机（量子位 QbitAI）
 
 ## 主题速览
 
 ### 产品与应用
 
-<a id="人形机器人开发者集合众擎开放大小脑10亿产业级生态支持计划也来了"></a>
-#### 人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了
-摘要：一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513352.html)
-
-<a id="全国首批首家商汤大装置获token工厂智算能力最高评级"></a>
-#### 全国首批首家！商汤大装置获Token工厂智算能力最高评级
-摘要：商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513346.html)
-
-<a id="韦东奕再获大奖攻克近140年数学难题获两位院士共同提名"></a>
-#### 韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名
-摘要：淡泊名利，实至名归🎉
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513320.html)
-
-<a id="deepseek-app突然更新账单网友要收费了"></a>
-#### DeepSeek APP突然更新账单，网友：要收费了？
-摘要：网页App双端亮出聊天账单
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513305.html)
-
-<a id="刚刚首个带跨任务空间记忆的原生基模开源机器人端侧就能跑"></a>
-#### 刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑
-摘要：地图能随时修，记忆能跨任务用
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513227.html)
-
-<a id="钛动科技-腾讯云达成战略合作用ai打开企业全球增长新空间"></a>
-#### 钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间
-摘要：企业需要有用的 AI
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513194.html)
-
-<a id="蚂蚁灵波发布lingbot-map-20模型自己修正空间记忆把地图画更准"></a>
-#### 蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准
-摘要：11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513211.html)
-
-<a id="腾讯混元发布-hy3d-36高模表面更整洁结构更清晰刻画更细腻"></a>
-#### 腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻
-摘要：3D生成的竞争重点正在从“能看”转向“能用”
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513155.html)
-
-<a id="具身公司抱团回应通用大模型跨维打击没那么简单"></a>
-#### 具身公司抱团回应：通用大模型跨维打击？没那么简单
+<a id="机器人也有三折叠了明年量产进家庭"></a>
+#### 机器人也有“三折叠”了！明年量产进家庭
 摘要：（无摘要）
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513125.html)
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513654.html)
 
-<a id="nexosai-ai-adoption-platform-puts-200-models-behind-one-ai-gateway-with-budget-l"></a>
-#### nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in
-摘要：nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost.
-来源：[MarkTechPost](https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/)
+<a id="审稿人匿名的时代结束了claude一句话就能找出谁是谁"></a>
+#### 审稿人匿名的时代结束了！Claude一句话就能找出谁是谁
+摘要：怕是要被Claude给搅黄了
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513627.html)
 
-<a id="sakana-ai-releases-namazu-small-a-30b-model-built-on-nemotron-3-nano"></a>
-#### Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano
-摘要：Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost.
-来源：[MarkTechPost](https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/)
+<a id="刚刚a社否认投毒ai研究恩claude有时会犯错"></a>
+#### 刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错
+摘要：马斯克：亟需反内鬼机制
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513611.html)
+
+<a id="200亿美元史上最贵ai自媒体"></a>
+#### 200亿美元…史上最贵AI自媒体
+摘要：这可能是有史以来，ROI（投资回报率）最高的个人博客。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513577.html)
+
+<a id="谷歌tibo亲授gemini-4-neon内部打开方式第一步删光旧规则"></a>
+#### 谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则
+摘要：这两天转投Gemini的有福了！
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513555.html)
+
+<a id="刚刚8192张昇腾训出285b大模型权重开源32页训练手册全公开"></a>
+#### 刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开
+摘要：国产芯片训千亿大模型，终于有人把施工图纸摊开了
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513535.html)
+
+<a id="xai联创张国栋戴自航创业90天搓出互联网时光机"></a>
+#### xAI联创张国栋戴自航创业，90天搓出互联网时光机
+摘要：这还只是热身
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513507.html)
+
+<a id="最新黎曼猜想证明通过独立验证"></a>
+#### 最新：黎曼猜想证明通过独立验证！
+摘要：六种检查全通过
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513484.html)
+
+<a id="用claude证明黎曼猜想的90后数学家收到了致命威胁"></a>
+#### 用Claude证明黎曼猜想的90后数学家，收到了致命威胁
+摘要：为了证明黎曼猜想，他已经准备了十几年
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513463.html)
+
+<a id="llamaindex-releases-ocria-nano-1-81m-parameter-ocr-model-for-cpus"></a>
+#### LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs
+摘要：LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared fir
+来源：[MarkTechPost](https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/)
+
+<a id="ant-group-releases-lingsante-31-flash-an-open-weight-moe-model-with-560b-total-p"></a>
+#### Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token
+摘要：Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed. The post Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total 
+来源：[MarkTechPost](https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/)
 
 <a id="announcements"></a>
 #### Announcements
@@ -91,24 +91,22 @@ title: "AI 资讯博客 - 今日更新"
 摘要：（无摘要）
 来源：[Anthropic News](https://www.anthropic.com/news/public-benefit-fund)
 
-### 智能体Agent
+<a id="anthropic-files-s-1-with-the-sec-for-proposed-initial-public-offeringtoday-anthr"></a>
+#### Anthropic files S-1 with the SEC for proposed initial public offeringToday, Anthropic, PBC filed a registration statemen
+摘要：（无摘要）
+来源：[Anthropic News](https://www.anthropic.com/news/s1-sec)
 
-<a id="20个ai-agents组队4天狂跑350次实验超越clickbench最佳公开成绩"></a>
-#### 20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩
-摘要：Quickwit查询总耗时降31%，最高降87%
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513163.html)
+### 安全与对齐
 
-### 训练与推理优化
-
-<a id="tencent-open-sources-dfly2-speculative-decoding-that-reuses-the-targets-sparse-k"></a>
-#### Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache
-摘要：Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%. The post Tencent Open-Sources DFly2: Speculative Decoding That Reuse
-来源：[MarkTechPost](https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/)
+<a id="982成功率暴降至02360北大点破安全训练刷分现状acl26"></a>
+#### 98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26
+摘要：让安全训练持续获得新的挑战与反馈
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513642.html)
 
 ## 延伸阅读
 
-- [人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了](https://www.qbitai.com/2026/11/513352.html)
-- [全国首批首家！商汤大装置获Token工厂智算能力最高评级](https://www.qbitai.com/2026/11/513346.html)
-- [韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名](https://www.qbitai.com/2026/11/513320.html)
-- [DeepSeek APP突然更新账单，网友：要收费了？](https://www.qbitai.com/2026/11/513305.html)
-- [刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑](https://www.qbitai.com/2026/11/513227.html)
+- [机器人也有“三折叠”了！明年量产进家庭](https://www.qbitai.com/2026/11/513654.html)
+- [98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26](https://www.qbitai.com/2026/11/513642.html)
+- [审稿人匿名的时代结束了！Claude一句话就能找出谁是谁](https://www.qbitai.com/2026/11/513627.html)
+- [刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错](https://www.qbitai.com/2026/11/513611.html)
+- [200亿美元…史上最贵AI自媒体](https://www.qbitai.com/2026/11/513577.html)
