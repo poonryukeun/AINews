@@ -576,3 +576,4 @@
 - 2026-11-26｜OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime Allowing Agents to Defend Systems Without Downtime → [查看](../posts/2026-11-26.md#openai-and-cisco-releases-shirudo-an-open-source-linux-runtime-allowing-agents-t)
 - 2026-11-27｜20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩 → [查看](../posts/2026-11-27.md#20个ai-agents组队4天狂跑350次实验超越clickbench最佳公开成绩)
 - 2026-11-28｜20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩 → [查看](../posts/2026-11-28.md#20个ai-agents组队4天狂跑350次实验超越clickbench最佳公开成绩)
+- 2026-11-30｜无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力 → [查看](../posts/2026-11-30.md#无需agentmanifold-ai流形空间登顶robodojo主榜物理ai开始创造生产力)
