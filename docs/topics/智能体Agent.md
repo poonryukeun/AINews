@@ -577,3 +577,5 @@
 - 2026-11-27｜20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩 → [查看](../posts/2026-11-27.md#20个ai-agents组队4天狂跑350次实验超越clickbench最佳公开成绩)
 - 2026-11-28｜20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩 → [查看](../posts/2026-11-28.md#20个ai-agents组队4天狂跑350次实验超越clickbench最佳公开成绩)
 - 2026-11-30｜无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力 → [查看](../posts/2026-11-30.md#无需agentmanifold-ai流形空间登顶robodojo主榜物理ai开始创造生产力)
+- 2026-12-01｜Securing the enterprise with AI detection and response → [查看](../posts/2026-12-01.md#securing-the-enterprise-with-ai-detection-and-response)
+- 2026-12-01｜Raising the stakes for enterprise networks with AI modernization → [查看](../posts/2026-12-01.md#raising-the-stakes-for-enterprise-networks-with-ai-modernization)

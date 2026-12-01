@@ -4,7 +4,7 @@ title: "AI 资讯博客 - 今日更新"
 
 # AI 资讯博客
 
-> ✅ **2026-11-30** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
+> ✅ **2026-12-01** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
 > 
 > 每日自动更新，聚合 AI 领域重要资讯。
 
@@ -13,102 +13,111 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 今日要点
 
-- 刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果（量子位 QbitAI）
-- 范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope（量子位 QbitAI）
-- 3年20倍，自动驾驶卡车开始收「复利」（量子位 QbitAI）
-- o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”（量子位 QbitAI）
-- 无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力（量子位 QbitAI）
-- 腾讯AI赛马：WorkBuddy已立（量子位 QbitAI）
-- “AI股神”167页内部信曝光：A社之外，皆为输家（量子位 QbitAI）
-- 机器人也有“三折叠”了！明年量产进家庭（量子位 QbitAI）
+- 让怪兽在游戏中跳“闪身步”，总共分几步？（量子位 QbitAI）
+- 自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry（量子位 QbitAI）
+- 阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片（量子位 QbitAI）
+- 把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了（量子位 QbitAI）
+- GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者（量子位 QbitAI）
+- 密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证（量子位 QbitAI）
+- 让物理AI走进车间，亿脑万象工业大模型在联合国全球首发（量子位 QbitAI）
+- 赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…（量子位 QbitAI）
 
 ## 主题速览
 
 ### 产品与应用
 
-<a id="刚刚黎曼猜想升级版也被ai攻破00后华人女生创业公司成果"></a>
-#### 刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果
-摘要：AI在数学领域开无双了……
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513824.html)
+<a id="让怪兽在游戏中跳闪身步总共分几步"></a>
+#### 让怪兽在游戏中跳“闪身步”，总共分几步？
+摘要：技术红利正在向建模之外的制作链条扩散。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514272.html)
 
-<a id="范式智能开源phai-a1phai-m1权重上线hugging-face与modelscope"></a>
-#### 范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope
-摘要：11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513820.html)
+<a id="自动驾驶大模型的六个问题小米想明白了什么深入解读小米自驾团队最新技术报告drivefoundry"></a>
+#### 自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry
+摘要：车上做决定和车下改模型，可以沿着同一条记录往回查
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514239.html)
 
-<a id="3年20倍自动驾驶卡车开始收复利"></a>
-#### 3年20倍，自动驾驶卡车开始收「复利」
-摘要：原生货运物理AI
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513789.html)
+<a id="阶跃发布全新旗舰step-51t以下全球第一5块钱直出饥饿游戏宣传片"></a>
+#### 阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片
+摘要：用更少的Token，兑现更强的智能。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514193.html)
 
-<a id="o1之父劝优秀学生抓紧辍学等毕业再来搞ai就晚了"></a>
-#### o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”
-摘要：辍学并加入AI实验室
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513767.html)
+<a id="github万星开发者批量入驻b站加码亿级流量扶持ai开发者"></a>
+#### GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者
+摘要：12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514127.html)
 
-<a id="腾讯ai赛马workbuddy已立"></a>
-#### 腾讯AI赛马：WorkBuddy已立
-摘要：（无摘要）
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513721.html)
+<a id="密码学突发大地震claude内部模型连发4篇论文385个定理全部通过lean验证"></a>
+#### 密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证
+摘要：直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514115.html)
 
-<a id="ai股神167页内部信曝光a社之外皆为输家"></a>
-#### “AI股神”167页内部信曝光：A社之外，皆为输家
-摘要：（无摘要）
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513695.html)
+<a id="让物理ai走进车间亿脑万象工业大模型在联合国全球首发"></a>
+#### 让物理AI走进车间，亿脑万象工业大模型在联合国全球首发
+摘要：当大模型开始理解材料、结构与工艺，制造业下一幕正在开场
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514071.html)
 
-<a id="机器人也有三折叠了明年量产进家庭"></a>
-#### 机器人也有“三折叠”了！明年量产进家庭
-摘要：（无摘要）
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513654.html)
+<a id="赛场煮饺子机器人求签卜卦自变量这届具身黑客松有点超前"></a>
+#### 赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…
+摘要：不必从头训模型
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514038.html)
 
-<a id="审稿人匿名的时代结束了claude一句话就能找出谁是谁"></a>
-#### 审稿人匿名的时代结束了！Claude一句话就能找出谁是谁
-摘要：怕是要被Claude给搅黄了
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513627.html)
+<a id="ai游戏狂飙后我在武汉看到了游戏工业新的方向"></a>
+#### AI游戏狂飙后，我在武汉看到了游戏工业新的方向
+摘要：全球AI前沿研究，又盯上了游戏
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514008.html)
 
-<a id="llamaindex-releases-ocria-nano-1-81m-parameter-ocr-model-for-cpus"></a>
-#### LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs
-摘要：LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared fir
-来源：[MarkTechPost](https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/)
+<a id="请以我的名字呼唤我从这一年的变化追问商业的下一程丨wise2026圆满落幕"></a>
+#### 请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕
+摘要：11月28日，WISE2026商业之王大会在北京亦庄收官。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513962.html)
 
-<a id="ant-group-releases-lingsante-31-flash-an-open-weight-moe-model-with-560b-total-p"></a>
-#### Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token
-摘要：Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed. The post Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total 
-来源：[MarkTechPost](https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/)
+<a id="ai-has-helped-crack-the-no-1-problem-in-math-what-now"></a>
+#### AI has helped crack the No. 1 problem in math. What now?
+摘要：This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)
 
-<a id="announcements"></a>
-#### Announcements
-摘要：（无摘要）
-来源：[Anthropic News](https://www.anthropic.com/news/announcements)
+<a id="heres-what-you-need-to-know-about-ais-potential-threat-to-encryption"></a>
+#### Here’s what you need to know about AI’s potential threat to encryption
+摘要：MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
 
-<a id="investing-in-the-public-benefitwere-committing-a-portion-of-anthropics-shares-to"></a>
-#### Investing in the public benefitWe’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a 
-摘要：（无摘要）
-来源：[Anthropic News](https://www.anthropic.com/news/public-benefit-fund)
+### 多模态
 
-<a id="anthropic-files-s-1-with-the-sec-for-proposed-initial-public-offeringtoday-anthr"></a>
-#### Anthropic files S-1 with the SEC for proposed initial public offeringToday, Anthropic, PBC filed a registration statemen
-摘要：（无摘要）
-来源：[Anthropic News](https://www.anthropic.com/news/s1-sec)
+<a id="把gpt-62级视觉能力塞进05b模型百度开源新作卷疯了"></a>
+#### 把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了
+摘要：梗图、论文、CAD工程图全能重绘，还能拆开改
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514133.html)
 
 ### 安全与对齐
 
-<a id="982成功率暴降至02360北大点破安全训练刷分现状acl26"></a>
-#### 98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26
-摘要：让安全训练持续获得新的挑战与反馈
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513642.html)
+<a id="anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"></a>
+#### Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
+摘要：Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
 
 ### 智能体Agent
 
-<a id="无需agentmanifold-ai流形空间登顶robodojo主榜物理ai开始创造生产力"></a>
-#### 无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力
-摘要：（无摘要）
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/11/513753.html)
+<a id="securing-the-enterprise-with-ai-detection-and-response"></a>
+#### Securing the enterprise with AI detection and response
+摘要：A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/)
+
+<a id="raising-the-stakes-for-enterprise-networks-with-ai-modernization"></a>
+#### Raising the stakes for enterprise networks with AI modernization
+摘要：Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/)
+
+### 训练与推理优化
+
+<a id="anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"></a>
+#### Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
+摘要：Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
 
 ## 延伸阅读
 
-- [刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果](https://www.qbitai.com/2026/11/513824.html)
-- [范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope](https://www.qbitai.com/2026/11/513820.html)
-- [3年20倍，自动驾驶卡车开始收「复利」](https://www.qbitai.com/2026/11/513789.html)
-- [o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”](https://www.qbitai.com/2026/11/513767.html)
-- [无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力](https://www.qbitai.com/2026/11/513753.html)
+- [让怪兽在游戏中跳“闪身步”，总共分几步？](https://www.qbitai.com/2026/12/514272.html)
+- [自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry](https://www.qbitai.com/2026/12/514239.html)
+- [阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片](https://www.qbitai.com/2026/12/514193.html)
+- [把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了](https://www.qbitai.com/2026/12/514133.html)
+- [GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者](https://www.qbitai.com/2026/12/514127.html)
