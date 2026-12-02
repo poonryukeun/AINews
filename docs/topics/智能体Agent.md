@@ -579,3 +579,6 @@
 - 2026-11-30｜无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力 → [查看](../posts/2026-11-30.md#无需agentmanifold-ai流形空间登顶robodojo主榜物理ai开始创造生产力)
 - 2026-12-01｜Securing the enterprise with AI detection and response → [查看](../posts/2026-12-01.md#securing-the-enterprise-with-ai-detection-and-response)
 - 2026-12-01｜Raising the stakes for enterprise networks with AI modernization → [查看](../posts/2026-12-01.md#raising-the-stakes-for-enterprise-networks-with-ai-modernization)
+- 2026-12-03｜黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent → [查看](../posts/2026-12-03.md#黄仁勋缺席gtc英伟达照样放开源大招旗舰开源模型更新主攻coding和agent)
+- 2026-12-03｜Securing the enterprise with AI detection and response → [查看](../posts/2026-12-03.md#securing-the-enterprise-with-ai-detection-and-response)
+- 2026-12-03｜Raising the stakes for enterprise networks with AI modernization → [查看](../posts/2026-12-03.md#raising-the-stakes-for-enterprise-networks-with-ai-modernization)
