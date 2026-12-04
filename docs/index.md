@@ -4,7 +4,7 @@ title: "AI 资讯博客 - 今日更新"
 
 # AI 资讯博客
 
-> ✅ **2026-12-03** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
+> ✅ **2026-12-04** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
 > 
 > 每日自动更新，聚合 AI 领域重要资讯。
 
@@ -13,111 +13,100 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 今日要点
 
-- 刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了（量子位 QbitAI）
-- OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型（量子位 QbitAI）
-- 倒计时7天！一年一度的AI年度大戏，不要错过！（量子位 QbitAI）
-- 蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿（量子位 QbitAI）
-- 黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent（量子位 QbitAI）
-- 万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”（量子位 QbitAI）
-- 让怪兽在游戏中跳“闪身步”，总共分几步？（量子位 QbitAI）
-- 自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry（量子位 QbitAI）
+- Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破（量子位 QbitAI）
+- 顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄（量子位 QbitAI）
+- 小鹏用世界模型搭建了一座虚拟城市：有时空记忆（量子位 QbitAI）
+- 即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…（量子位 QbitAI）
+- 登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻（量子位 QbitAI）
+- 超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」（量子位 QbitAI）
+- 对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”（量子位 QbitAI）
+- 魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km（量子位 QbitAI）
 
 ## 主题速览
 
 ### 产品与应用
 
-<a id="刚刚云计算一哥首个开源大模型发布有美版deepseek那味儿了"></a>
-#### 刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了
-摘要：万亿参数，2200 Token/s
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514404.html)
+<a id="claude又攻克数十年数学悬案希尔伯特空间不变子空间问题告破"></a>
+#### Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破
+摘要：（无摘要）
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514860.html)
 
-<a id="倒计时7天一年一度的ai年度大戏不要错过"></a>
-#### 倒计时7天！一年一度的AI年度大戏，不要错过！
-摘要：12月9日，锁定MEET2027智能未来大会
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514391.html)
+<a id="顶级黑客认输ai现在比我更聪明梁文锋会是这个时代的英雄"></a>
+#### 顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄
+摘要：奇点真的存在
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514845.html)
 
-<a id="蔚来盈利不再是新闻但这季度投资长鑫多赚了84亿"></a>
-#### 蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿
-摘要：李斌：蔚来在国内还有翻倍空间
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514369.html)
+<a id="小鹏用世界模型搭建了一座虚拟城市有时空记忆"></a>
+#### 小鹏用世界模型搭建了一座虚拟城市：有时空记忆
+摘要：小鹏图灵世界模型完成重要升级
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514773.html)
 
-<a id="万台无人车集体变身老司机九识世界模型vla上车专治马路鬼探头"></a>
-#### 万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”
-摘要：“造车不是主要瓶颈了”
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514312.html)
+<a id="即梦再上sota模型seedaudio-15你把电影录音棚塞进模型里了吧"></a>
+#### 即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…
+摘要：配乐、音效、对话全拿捏
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514731.html)
 
-<a id="让怪兽在游戏中跳闪身步总共分几步"></a>
-#### 让怪兽在游戏中跳“闪身步”，总共分几步？
-摘要：技术红利正在向建模之外的制作链条扩散。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514272.html)
+<a id="登顶全国人气榜第一盘一盘亦庄-opc-超级派现场六大高光时刻"></a>
+#### 登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻
+摘要：北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514618.html)
 
-<a id="自动驾驶大模型的六个问题小米想明白了什么深入解读小米自驾团队最新技术报告drivefoundry"></a>
-#### 自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry
-摘要：车上做决定和车下改模型，可以沿着同一条记录往回查
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514239.html)
+<a id="超40亿融资创纪录oceanbase要破企业ai最难的数据关"></a>
+#### 超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」
+摘要：投后总估值有望超240亿元
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514561.html)
 
-<a id="阶跃发布全新旗舰step-51t以下全球第一5块钱直出饥饿游戏宣传片"></a>
-#### 阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片
-摘要：用更少的Token，兑现更强的智能。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514193.html)
+<a id="对标200亿美元独角兽mercor高阶数据被中国玩家做成了10倍增长"></a>
+#### 对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”
+摘要：AI数据行业的游戏规则变了
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514545.html)
 
-<a id="building-the-next-cognitive-network"></a>
-#### Building the next cognitive network
-摘要：For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)
+<a id="魏牌三车齐发首款纯电旗舰开启预订混合固液电池5分钟补能260km"></a>
+#### 魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km
+摘要：魏牌迈向全动力布局
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514540.html)
 
-<a id="the-generative-ai-recommender-report-2026-a-landscape-on-semantic-ids-reinforcem"></a>
-#### The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving
-摘要：The Generative Recommender Report 2026 maps 24 systems from 12 companies. Kuaishou, Tencent and Pinterest fold cascade stages into 1 model in production, and Yandex SONA lifted Active Users +4.53% in A/B. The post The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement 
-来源：[MarkTechPost](https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/)
+<a id="上海创智学院一群学生从零训出千亿级开源基模"></a>
+#### 上海创智学院：一群学生，从零训出千亿级开源基模
+摘要：跻身300B量级第一梯队
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514531.html)
 
-### 多模态
+<a id="太初元碁与北航杭研院共建异构智能计算联合实验室"></a>
+#### 太初元碁与北航杭研院共建异构智能计算联合实验室
+摘要：异构智能计算联合实验室在浙江杭州正式揭牌
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514527.html)
 
-<a id="omai联汇再获资本青睐完成新一轮融资加速领跑物理ai基础模型"></a>
-#### OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型
-摘要：OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514400.html)
+<a id="rethinking-governance-for-ai-at-scale"></a>
+#### Rethinking governance for AI at scale
+摘要：The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to 
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)
 
-<a id="把gpt-62级视觉能力塞进05b模型百度开源新作卷疯了"></a>
-#### 把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了
-摘要：梗图、论文、CAD工程图全能重绘，还能拆开改
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514133.html)
+<a id="building-for-two-complementary-modes-of-ai-work"></a>
+#### Building for two complementary modes of AI work
+摘要：To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)
 
-### 安全与对齐
+<a id="nvidia-releases-codonfm-5b-an-open-codon-level-rna-foundation-model"></a>
+#### NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model
+摘要：NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost.
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/)
 
-<a id="anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"></a>
-#### Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
-摘要：Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
+<a id="nvidia-open-sources-kumo-engine-to-train-gnns-on-relational-databases"></a>
+#### NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases
+摘要：NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data. The post NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases appeared first o
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/)
 
 ### 智能体Agent
 
-<a id="黄仁勋缺席gtc英伟达照样放开源大招旗舰开源模型更新主攻coding和agent"></a>
-#### 黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent
-摘要：明年要把72颗Rubin送进太空
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514331.html)
-
-<a id="securing-the-enterprise-with-ai-detection-and-response"></a>
-#### Securing the enterprise with AI detection and response
-摘要：A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/)
-
-<a id="raising-the-stakes-for-enterprise-networks-with-ai-modernization"></a>
-#### Raising the stakes for enterprise networks with AI modernization
-摘要：Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/)
-
-### 训练与推理优化
-
-<a id="anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"></a>
-#### Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
-摘要：Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
+<a id="ai2-releases-molmoweb-2-open-visual-web-agents-trained-with-reinforcement-learni"></a>
+#### Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL
+摘要：Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-Mind2Web in Ai2's tests. The post Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL appeared first on M
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/)
 
 ## 延伸阅读
 
-- [刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了](https://www.qbitai.com/2026/12/514404.html)
-- [OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html)
-- [倒计时7天！一年一度的AI年度大戏，不要错过！](https://www.qbitai.com/2026/12/514391.html)
-- [蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿](https://www.qbitai.com/2026/12/514369.html)
-- [黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent](https://www.qbitai.com/2026/12/514331.html)
+- [Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破](https://www.qbitai.com/2026/12/514860.html)
+- [顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄](https://www.qbitai.com/2026/12/514845.html)
+- [小鹏用世界模型搭建了一座虚拟城市：有时空记忆](https://www.qbitai.com/2026/12/514773.html)
+- [即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…](https://www.qbitai.com/2026/12/514731.html)
+- [登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻](https://www.qbitai.com/2026/12/514618.html)
