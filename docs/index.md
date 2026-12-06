@@ -4,7 +4,7 @@ title: "AI 资讯博客 - 今日更新"
 
 # AI 资讯博客
 
-> ✅ **2026-12-05** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
+> ✅ **2026-12-06** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
 > 
 > 每日自动更新，聚合 AI 领域重要资讯。
 
@@ -13,73 +13,68 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 今日要点
 
-- 奥特曼马斯克握手言和！Grok Build重获全系GPT-6（量子位 QbitAI）
-- 豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样（量子位 QbitAI）
-- SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇（量子位 QbitAI）
-- 面壁智能周树峰：密度定律推动智能从云端走向端侧（量子位 QbitAI）
-- 开源中国D轮融资完成 穿越周期筑牢开发者底座（量子位 QbitAI）
-- AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题（量子位 QbitAI）
-- 登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora（量子位 QbitAI）
-- 认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布（量子位 QbitAI）
+- MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness（量子位 QbitAI）
+- 黄仁勋，硅谷最后的古典CEO，站在二次出局路口（量子位 QbitAI）
+- DeepSeek爆改成循环Transformer！4张GPU就能循环8轮（量子位 QbitAI）
+- Claude预训练loss曲线公开！烧掉的算力远低预期（量子位 QbitAI）
+- 上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品（量子位 QbitAI）
+- 刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！（量子位 QbitAI）
+- 刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑（量子位 QbitAI）
+- 最新研究：失眠怕不是缺维D了（量子位 QbitAI）
 
 ## 主题速览
 
 ### 产品与应用
 
-<a id="奥特曼马斯克握手言和grok-build重获全系gpt-6"></a>
-#### 奥特曼马斯克握手言和！Grok Build重获全系GPT-6
-摘要：（无摘要）
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/515018.html)
+<a id="黄仁勋硅谷最后的古典ceo站在二次出局路口"></a>
+#### 黄仁勋，硅谷最后的古典CEO，站在二次出局路口
+摘要：皮衣换成了夹克，没变的是面临的危机。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/515585.html)
 
-<a id="豆包工作ai同事来了进通讯录走审批团队共用的领先形态长这样"></a>
-#### 豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样
-摘要：全组共用一个AI同事，超丝滑！
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514978.html)
+<a id="deepseek爆改成循环transformer4张gpu就能循环8轮"></a>
+#### DeepSeek爆改成循环Transformer！4张GPU就能循环8轮
+摘要：循环放进编码器，真的更有用吗？
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/515552.html)
 
-<a id="superlink-2026千位一线投资人齐聚北京链接创投生态新机遇"></a>
-#### SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇
-摘要：12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514970.html)
+<a id="claude预训练loss曲线公开烧掉的算力远低预期"></a>
+#### Claude预训练loss曲线公开！烧掉的算力远低预期
+摘要：Anthropic公开历代Claude训练底牌
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/515539.html)
 
-<a id="面壁智能周树峰密度定律推动智能从云端走向端侧"></a>
-#### 面壁智能周树峰：密度定律推动智能从云端走向端侧
-摘要：2026企业家博鳌论坛系列活动在海南博鳌举行
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514935.html)
+<a id="刚刚openai宣称证伪四维光滑庞加莱猜想"></a>
+#### 刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！
+摘要：两条技术路线，寻找四维空间的反例
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/515507.html)
 
-<a id="开源中国d轮融资完成-穿越周期筑牢开发者底座"></a>
-#### 开源中国D轮融资完成 穿越周期筑牢开发者底座
-摘要：近日，国内头部科技创新基础设施服务商开源中国完成D轮融资
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514932.html)
+<a id="刚刚奥数金牌正式进入15b模型时代国产开源手机就能跑"></a>
+#### 刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑
+摘要：MiniCPM5-15B-A2.5B，了解一下~
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/515458.html)
 
-<a id="登顶robocurve具身模型实测榜来自破壳机器人的poke-aurora"></a>
-#### 登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora
-摘要：许华哲创业最新交卷
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514914.html)
+<a id="最新研究失眠怕不是缺维d了"></a>
+#### 最新研究：失眠怕不是缺维D了
+摘要：想睡个好觉，原来咱还得关心下维D补的够不够。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/515422.html)
 
-<a id="认知成本降低74长程任务成功率达95腾讯具身智能最新成果apexio-10发布"></a>
-#### 认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布
-摘要：让认知与“感知行动”高效协作
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514888.html)
+<a id="claude之父黄仁勋是个贪婪的人"></a>
+#### Claude之父：黄仁勋是个贪婪的人
+摘要：CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/515393.html)
 
-<a id="claude又攻克数十年数学悬案希尔伯特空间不变子空间问题告破"></a>
-#### Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破
-摘要：（无摘要）
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514860.html)
+<a id="给机器人算时薪给skill建工厂逐际动力又爆非共识了"></a>
+#### 给机器人算时薪、给skill建工厂，逐际动力又爆非共识了
+摘要：机器的身体可以被丢进火炉，但本事得留下来。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/515122.html)
 
-<a id="顶级黑客认输ai现在比我更聪明梁文锋会是这个时代的英雄"></a>
-#### 顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄
-摘要：奇点真的存在
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514845.html)
+<a id="amazon-releases-chronos-3-a-15b-time-series-model-steered-by-text"></a>
+#### Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text
+摘要：Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/)
 
-<a id="rethinking-governance-for-ai-at-scale"></a>
-#### Rethinking governance for AI at scale
-摘要：The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to 
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)
-
-<a id="building-for-two-complementary-modes-of-ai-work"></a>
-#### Building for two complementary modes of AI work
-摘要：To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)
+<a id="sakana-ai-introduces-hilbnets-a-unified-geometric-deep-learning-framework"></a>
+#### Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework
+摘要：Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep 
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/)
 
 <a id="mistral-ai-releases-crashtral-a-15b-crash-simulation-foundation-model"></a>
 #### Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model
@@ -95,10 +90,15 @@ title: "AI 资讯博客 - 今日更新"
 
 ### 智能体Agent
 
-<a id="aicon-北京-2026-开幕在即当-ai-开始承担工作13-大专题58-场演讲回答-agent-落地生产的真问题"></a>
-#### AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题
-摘要：AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/514926.html)
+<a id="msra全新开源agent框架一个bash跑赢御三家官方harness"></a>
+#### MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness
+摘要：Agent框架也有苦涩的教训
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/515599.html)
+
+<a id="上世纪国产agent论文火了满篇当今ai热词武汉理工出品"></a>
+#### 上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品
+摘要：1999年，Agent就得有记忆了
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/515519.html)
 
 <a id="google-ai-releases-medgemma-2-open-medical-ai-model-with-tool-calling"></a>
 #### Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling
@@ -107,8 +107,8 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 延伸阅读
 
-- [奥特曼马斯克握手言和！Grok Build重获全系GPT-6](https://www.qbitai.com/2026/12/515018.html)
-- [豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样](https://www.qbitai.com/2026/12/514978.html)
-- [SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇](https://www.qbitai.com/2026/12/514970.html)
-- [面壁智能周树峰：密度定律推动智能从云端走向端侧](https://www.qbitai.com/2026/12/514935.html)
-- [开源中国D轮融资完成 穿越周期筑牢开发者底座](https://www.qbitai.com/2026/12/514932.html)
+- [MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness](https://www.qbitai.com/2026/12/515599.html)
+- [黄仁勋，硅谷最后的古典CEO，站在二次出局路口](https://www.qbitai.com/2026/12/515585.html)
+- [DeepSeek爆改成循环Transformer！4张GPU就能循环8轮](https://www.qbitai.com/2026/12/515552.html)
+- [Claude预训练loss曲线公开！烧掉的算力远低预期](https://www.qbitai.com/2026/12/515539.html)
+- [上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品](https://www.qbitai.com/2026/12/515519.html)

@@ -585,3 +585,6 @@
 - 2026-12-04｜Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL → [查看](../posts/2026-12-04.md#ai2-releases-molmoweb-2-open-visual-web-agents-trained-with-reinforcement-learni)
 - 2026-12-05｜AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题 → [查看](../posts/2026-12-05.md#aicon-北京-2026-开幕在即当-ai-开始承担工作13-大专题58-场演讲回答-agent-落地生产的真问题)
 - 2026-12-05｜Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling → [查看](../posts/2026-12-05.md#google-ai-releases-medgemma-2-open-medical-ai-model-with-tool-calling)
+- 2026-12-06｜MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness → [查看](../posts/2026-12-06.md#msra全新开源agent框架一个bash跑赢御三家官方harness)
+- 2026-12-06｜上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品 → [查看](../posts/2026-12-06.md#上世纪国产agent论文火了满篇当今ai热词武汉理工出品)
+- 2026-12-06｜Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling → [查看](../posts/2026-12-06.md#google-ai-releases-medgemma-2-open-medical-ai-model-with-tool-calling)
