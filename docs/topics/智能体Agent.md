@@ -590,3 +590,5 @@
 - 2026-12-06｜Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling → [查看](../posts/2026-12-06.md#google-ai-releases-medgemma-2-open-medical-ai-model-with-tool-calling)
 - 2026-12-07｜MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness → [查看](../posts/2026-12-07.md#msra全新开源agent框架一个bash跑赢御三家官方harness)
 - 2026-12-07｜上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品 → [查看](../posts/2026-12-07.md#上世纪国产agent论文火了满篇当今ai热词武汉理工出品)
+- 2026-12-10｜Fraud prevention as a catalyst for growth → [查看](../posts/2026-12-10.md#fraud-prevention-as-a-catalyst-for-growth)
+- 2026-12-10｜MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed → [查看](../posts/2026-12-10.md#minimax-open-sources-mflashkv-an-ssd-kv-cache-engine-at-hbm-speed)
