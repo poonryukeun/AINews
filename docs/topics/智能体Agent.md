@@ -592,3 +592,8 @@
 - 2026-12-07｜上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品 → [查看](../posts/2026-12-07.md#上世纪国产agent论文火了满篇当今ai热词武汉理工出品)
 - 2026-12-10｜Fraud prevention as a catalyst for growth → [查看](../posts/2026-12-10.md#fraud-prevention-as-a-catalyst-for-growth)
 - 2026-12-10｜MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed → [查看](../posts/2026-12-10.md#minimax-open-sources-mflashkv-an-ssd-kv-cache-engine-at-hbm-speed)
+- 2026-12-11｜21位AI一线大牛在北京分享的年度认知，已被300万人围观 → [查看](../posts/2026-12-11.md#21位ai一线大牛在北京分享的年度认知已被300万人围观)
+- 2026-12-11｜PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声 → [查看](../posts/2026-12-11.md#ppio-闭门沙龙别让沙箱的不稳定变成模型后训练的噪声)
+- 2026-12-11｜考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一 → [查看](../posts/2026-12-11.md#考崩一众vla斯坦福联合出题难倒机器人被这家清华系公司拿下第一)
+- 2026-12-11｜Fraud prevention as a catalyst for growth → [查看](../posts/2026-12-11.md#fraud-prevention-as-a-catalyst-for-growth)
+- 2026-12-11｜Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code → [查看](../posts/2026-12-11.md#sakana-ai-autosim-turns-physical-data-into-executable-simulation-code)
