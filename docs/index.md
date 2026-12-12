@@ -4,7 +4,7 @@ title: "AI 资讯博客 - 今日更新"
 
 # AI 资讯博客
 
-> ✅ **2026-12-11** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
+> ✅ **2026-12-12** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
 > 
 > 每日自动更新，聚合 AI 领域重要资讯。
 
@@ -13,48 +13,63 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 今日要点
 
-- 21位AI一线大牛在北京分享的年度认知，已被300万人围观（量子位 QbitAI）
-- 突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了（量子位 QbitAI）
-- 四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2（量子位 QbitAI）
-- 17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光（量子位 QbitAI）
-- OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！（量子位 QbitAI）
-- PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声（量子位 QbitAI）
-- 昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟（量子位 QbitAI）
-- 考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一（量子位 QbitAI）
+- 谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的（量子位 QbitAI）
+- 刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜（量子位 QbitAI）
+- MiniMax还有高手！内部模型MIM，今起向科研机构分级开放（量子位 QbitAI）
+- 网易有道CEO周枫：2026 年终观察——生产力 AI 的起点（量子位 QbitAI）
+- 无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地（量子位 QbitAI）
+- 刚刚，OpenAI被曝解散了数学团队（量子位 QbitAI）
+- 刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code（量子位 QbitAI）
+- 超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场（量子位 QbitAI）
 
 ## 主题速览
 
 ### 产品与应用
 
-<a id="突发黄仁勋年薪被降至1美元奖金停发新股票激励也没了"></a>
-#### 突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了
-摘要：奖金和新股票也暂停了
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516403.html)
+<a id="谷歌新版alphafold模型发布但和deepmind还是各玩各玩的"></a>
+#### 谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的
+摘要：两款语音模型，一并放送
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516661.html)
 
-<a id="四大榜单登顶国产触觉灵巧操作模型全栈开源超越gpt-6-astra与fable-52"></a>
-#### 四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2
-摘要：触觉训练数据暴涨近10倍
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516393.html)
+<a id="minimax还有高手内部模型mim今起向科研机构分级开放"></a>
+#### MiniMax还有高手！内部模型MIM，今起向科研机构分级开放
+摘要：“部分前沿研究能力超出预期”
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516558.html)
 
-<a id="17-年if-依然是创新者的主场极客公园创新大会-2027-现场高光"></a>
-#### 17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光
-摘要：12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516330.html)
+<a id="网易有道ceo周枫2026-年终观察生产力-ai-的起点"></a>
+#### 网易有道CEO周枫：2026 年终观察——生产力 AI 的起点
+摘要：网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516554.html)
 
-<a id="昆仑万维天工配音台上线38种语言一键成片低至2元分钟"></a>
-#### 昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟
-摘要：一句话，说给全世界听。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516312.html)
+<a id="刚刚openai被曝解散了数学团队"></a>
+#### 刚刚，OpenAI被曝解散了数学团队
+摘要：前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516523.html)
 
-<a id="国产灵巧手赛道跑出黑马成立半年在迪拜爆火"></a>
-#### 国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！
-摘要：高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516225.html)
+<a id="刚刚claude-duet全量上线opus-55原生自带云电脑还能指挥claude-code"></a>
+#### 刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code
+摘要：接入1.5万插件
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516515.html)
 
-<a id="a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-its-on-track"></a>
-#### A landmark report forecast AI doom by 2030. We checked if it’s on track
-摘要：In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)
+<a id="智己压轴旗舰3398万开卖后轮转向也能交给ai了"></a>
+#### 智己压轴旗舰33.98万开卖，后轮转向也能交给AI了
+摘要：全系标配3颗激光雷达+英伟达Thor
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516470.html)
+
+<a id="omai联汇赵天成从云端深度思考到端侧毫秒级响应物理ai需要重构大脑架构meet2027"></a>
+#### OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027
+摘要：通用智能正在从屏幕走向物理世界
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516452.html)
+
+<a id="why-dim-software-factories-are-the-way-forward"></a>
+#### Why dim software factories are the way forward
+摘要：In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/)
+
+<a id="thinking-machines-releases-inkling-2-mini-base-a-264b-open-base-model"></a>
+#### Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model
+摘要：Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research. The post Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model appea
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/)
 
 <a id="zyphra-releases-zaya15-8b-diffusion-a-self-speculative-moe-diffusion-llm-with-13"></a>
 #### Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding
@@ -63,17 +78,17 @@ title: "AI 资讯博客 - 今日更新"
 
 ### 多模态
 
-<a id="omai联汇正式发布vlx-x1-智算模组完善端侧ai通用大脑底座布局"></a>
-#### OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！
-摘要：Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516326.html)
-
-<a id="抽卡自由了15秒2k大片仅需2毛秘塔把ai视频干到1分钱秒"></a>
-#### 抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒
-摘要：白菜价满血MiniMax H3
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516214.html)
+<a id="刚刚国产ai视频模型实现24小时直播1分钟比离线生成1秒还便宜"></a>
+#### 刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜
+摘要：SenseNova Realita
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516571.html)
 
 ### 安全与对齐
+
+<a id="无问芯穹中标广东联通产互aipc项目以端云协同全栈技术加速端侧智能落地"></a>
+#### 无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地
+摘要：攻坚整机推理、端云协同与内生安全三道关
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516549.html)
 
 <a id="ai-writes-the-code-whos-securing-it-findings-from-the-2026-state-of-ai-in-appsec"></a>
 #### AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report
@@ -82,35 +97,27 @@ title: "AI 资讯博客 - 今日更新"
 
 ### 智能体Agent
 
-<a id="21位ai一线大牛在北京分享的年度认知已被300万人围观"></a>
-#### 21位AI一线大牛在北京分享的年度认知，已被300万人围观
-摘要：激辩Agent时代
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516410.html)
-
-<a id="ppio-闭门沙龙别让沙箱的不稳定变成模型后训练的噪声"></a>
-#### PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声
-摘要：「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516318.html)
-
-<a id="考崩一众vla斯坦福联合出题难倒机器人被这家清华系公司拿下第一"></a>
-#### 考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一
-摘要：都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516244.html)
-
-<a id="fraud-prevention-as-a-catalyst-for-growth"></a>
-#### Fraud prevention as a catalyst for growth
-摘要：At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/)
+<a id="超聚变亮相gitex-global-2026共建智能体时代让智企走进全球企业现场"></a>
+#### 超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场
+摘要：超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516501.html)
 
 <a id="sakana-ai-autosim-turns-physical-data-into-executable-simulation-code"></a>
 #### Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code
 摘要：Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared fi
 来源：[MarkTechPost](https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/)
 
+### 训练与推理优化
+
+<a id="无问芯穹中标广东联通产互aipc项目以端云协同全栈技术加速端侧智能落地"></a>
+#### 无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地
+摘要：攻坚整机推理、端云协同与内生安全三道关
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/516549.html)
+
 ## 延伸阅读
 
-- [21位AI一线大牛在北京分享的年度认知，已被300万人围观](https://www.qbitai.com/2026/12/516410.html)
-- [突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了](https://www.qbitai.com/2026/12/516403.html)
-- [四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2](https://www.qbitai.com/2026/12/516393.html)
-- [17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光](https://www.qbitai.com/2026/12/516330.html)
-- [OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！](https://www.qbitai.com/2026/12/516326.html)
+- [谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的](https://www.qbitai.com/2026/12/516661.html)
+- [刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜](https://www.qbitai.com/2026/12/516571.html)
+- [MiniMax还有高手！内部模型MIM，今起向科研机构分级开放](https://www.qbitai.com/2026/12/516558.html)
+- [网易有道CEO周枫：2026 年终观察——生产力 AI 的起点](https://www.qbitai.com/2026/12/516554.html)
+- [无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地](https://www.qbitai.com/2026/12/516549.html)

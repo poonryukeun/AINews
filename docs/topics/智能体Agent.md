@@ -597,3 +597,5 @@
 - 2026-12-11｜考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一 → [查看](../posts/2026-12-11.md#考崩一众vla斯坦福联合出题难倒机器人被这家清华系公司拿下第一)
 - 2026-12-11｜Fraud prevention as a catalyst for growth → [查看](../posts/2026-12-11.md#fraud-prevention-as-a-catalyst-for-growth)
 - 2026-12-11｜Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code → [查看](../posts/2026-12-11.md#sakana-ai-autosim-turns-physical-data-into-executable-simulation-code)
+- 2026-12-12｜超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场 → [查看](../posts/2026-12-12.md#超聚变亮相gitex-global-2026共建智能体时代让智企走进全球企业现场)
+- 2026-12-12｜Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code → [查看](../posts/2026-12-12.md#sakana-ai-autosim-turns-physical-data-into-executable-simulation-code)
