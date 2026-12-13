@@ -599,3 +599,4 @@
 - 2026-12-11｜Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code → [查看](../posts/2026-12-11.md#sakana-ai-autosim-turns-physical-data-into-executable-simulation-code)
 - 2026-12-12｜超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场 → [查看](../posts/2026-12-12.md#超聚变亮相gitex-global-2026共建智能体时代让智企走进全球企业现场)
 - 2026-12-12｜Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code → [查看](../posts/2026-12-12.md#sakana-ai-autosim-turns-physical-data-into-executable-simulation-code)
+- 2026-12-13｜京东这个Personal Agent，已经进化到替我尽孝了 → [查看](../posts/2026-12-13.md#京东这个personal-agent已经进化到替我尽孝了)
