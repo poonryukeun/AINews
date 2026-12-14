@@ -600,3 +600,5 @@
 - 2026-12-12｜超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场 → [查看](../posts/2026-12-12.md#超聚变亮相gitex-global-2026共建智能体时代让智企走进全球企业现场)
 - 2026-12-12｜Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code → [查看](../posts/2026-12-12.md#sakana-ai-autosim-turns-physical-data-into-executable-simulation-code)
 - 2026-12-13｜京东这个Personal Agent，已经进化到替我尽孝了 → [查看](../posts/2026-12-13.md#京东这个personal-agent已经进化到替我尽孝了)
+- 2026-12-14｜刚刚，TRAE上线Agent Team：打工人的三省六部 → [查看](../posts/2026-12-14.md#刚刚trae上线agent-team打工人的三省六部)
+- 2026-12-14｜网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027 → [查看](../posts/2026-12-14.md#网易有道张艺ai产品竞争正在向意图入口前移语音交互将在未来两三年迎来关键拐点meet2027)
