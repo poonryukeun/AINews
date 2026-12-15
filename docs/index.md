@@ -4,7 +4,7 @@ title: "AI 资讯博客 - 今日更新"
 
 # AI 资讯博客
 
-> ✅ **2026-12-14** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
+> ✅ **2026-12-16** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
 > 
 > 每日自动更新，聚合 AI 领域重要资讯。
 
@@ -13,100 +13,102 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 今日要点
 
-- 2万+大学生涌入CANN开源社区搞开发（量子位 QbitAI）
-- 00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力（量子位 QbitAI）
-- 蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027（量子位 QbitAI）
-- 百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山（量子位 QbitAI）
-- 全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统（量子位 QbitAI）
-- RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027（量子位 QbitAI）
-- 刚刚，TRAE上线Agent Team：打工人的三省六部（量子位 QbitAI）
-- 华为托举，玛莎拉蒂借“尊界”重新豪华（量子位 QbitAI）
+- 国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！（量子位 QbitAI）
+- 物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车（量子位 QbitAI）
+- 国产超节点，“旗舰”来了！（量子位 QbitAI）
+- 阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应（量子位 QbitAI）
+- 倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了（量子位 QbitAI）
+- 正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍（量子位 QbitAI）
+- 成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」（量子位 QbitAI）
+- 从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案（量子位 QbitAI）
 
 ## 主题速览
 
 ### 产品与应用
 
-<a id="2万大学生涌入cann开源社区搞开发"></a>
-#### 2万+大学生涌入CANN开源社区搞开发
-摘要：调库侠的尽头是手搓算子
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517230.html)
+<a id="国产ai用代码重建了整个卢浮宫居然还是个flash模型"></a>
+#### 国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！
+摘要：商汤SenseNova 6.9 Flash
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517454.html)
 
-<a id="00后占比过半近九成参赛者是新面孔b站ai创造公开赛第二赛季涌现年轻创造力"></a>
-#### 00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力
-摘要：12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517224.html)
+<a id="物理ai撞墙群核用机器狗3d高斯爆改数据流水线硅谷巨头排队上车"></a>
+#### 物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车
+摘要：世界模型不必二选一，群核开始批量生产机器人训练教材。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517395.html)
 
-<a id="蚂蚁顾进杰医疗模型的真正考场不在榜单meet2027"></a>
-#### 蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027
-摘要：“智效比”是模型落地的关键
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517194.html)
+<a id="国产超节点旗舰来了"></a>
+#### 国产超节点，“旗舰”来了！
+摘要：单柜192卡全互连
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517388.html)
 
-<a id="百曜科技半年内完成四轮融资启动登月计划攻克虚拟细胞三座大山"></a>
-#### 百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山
-摘要：2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517193.html)
+<a id="阿里发布世界模型happyoyster-15新增实时文本指令控制画面1秒响应"></a>
+#### 阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应
+摘要：12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517377.html)
 
-<a id="全球最小量产全彩光引擎仅-015-cm雷鸟创新发布第四代彩色光学系统"></a>
-#### 全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统
-摘要：12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517161.html)
+<a id="倒反天罡纯仿真训练效果逼近遥操整套训练系统开源了"></a>
+#### 倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了
+摘要：（无摘要）
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517350.html)
 
-<a id="rsi不止在模型层算力底座也要从人优化系统走向系统优化系统丨无问芯穹meet2027"></a>
-#### RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027
-摘要：Infra要从GPU Maxxing转向Token Maxxing
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517135.html)
+<a id="正行创新开源lento-10真机端到端闭环决策比gpt-6-astra快125倍"></a>
+#### 正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍
+摘要：真机闭环决策迈入亚秒级
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517336.html)
 
-<a id="华为托举玛莎拉蒂借尊界重新豪华"></a>
-#### 华为托举，玛莎拉蒂借“尊界”重新豪华
-摘要：新车国内直接挂“尊界”标
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517059.html)
+<a id="成立仅两个月斩获双项第一逻辑起源登顶robodojo珠峰"></a>
+#### 成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」
+摘要：刚官宣超亿元融资就交卷
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517316.html)
 
-<a id="即梦桌面端重磅上线携手英特尔联想告别卡顿与无效等待"></a>
-#### 即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待
-摘要：短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517024.html)
+<a id="从云端到终端soul华为云元汐联合打造ai硬件新方案"></a>
+#### 从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案
+摘要：给出AI走出手机的新方向
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517305.html)
+
+<a id="we-might-be-easier-to-clone-than-we-think"></a>
+#### We might be easier to clone than we think
+摘要：This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)
 
 <a id="doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves"></a>
 #### Doctors are getting paid $500 an hour to create AI clones of themselves
 摘要：Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st
 来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/)
 
-<a id="aleph-alpha-releases-bienenelfe-mini-119b-moe-065b-active-params"></a>
-#### Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params
-摘要：Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage. The post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on M
-来源：[MarkTechPost](https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/)
+<a id="genmo-introduces-mochi-2-a-45b-world-model-for-robot-control"></a>
+#### Genmo Introduces Mochi 2: A 45B World Model for Robot Control
+摘要：Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200. The post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost.
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/)
 
-<a id="how-llms-are-trained-a-step-by-step-guide-from-raw-web-text-to-reasoning-models"></a>
-#### How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models
-摘要：LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw We
-来源：[MarkTechPost](https://www.marktechpost.com/2026/12/13/how-llms-are-trained/)
+### 多模态
 
-<a id="google-deepmind-releases-alphafold-kinome-154m-kinase-predictions-across-6-speci"></a>
-#### Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species
-摘要：Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 S
-来源：[MarkTechPost](https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/)
+<a id="ai视频年终战可灵扔了个王炸一个preview干到sota45秒一镜到底高难度打斗戏全拿捏"></a>
+#### AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏
+摘要：AI动作戏迈入专业影视级
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517263.html)
 
-<a id="openai-releases-gpt-63-astra-673-on-terminal-bench-41-at-same-price"></a>
-#### OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price
-摘要：OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first o
-来源：[MarkTechPost](https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/)
+<a id="ai-taught-robots-to-think-now-they-need-to-learn-to-move"></a>
+#### AI taught robots to think. Now they need to learn to move.
+摘要：Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)
+
+<a id="openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac"></a>
+#### OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac
+摘要：OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11. The post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTe
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/)
 
 ### 智能体Agent
 
-<a id="刚刚trae上线agent-team打工人的三省六部"></a>
-#### 刚刚，TRAE上线Agent Team：打工人的三省六部
-摘要：告别Session牢笼
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517110.html)
-
-<a id="网易有道张艺ai产品竞争正在向意图入口前移语音交互将在未来两三年迎来关键拐点meet2027"></a>
-#### 网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027
-摘要：让Agent主动适应人的习惯
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517036.html)
+<a id="ai-coding新基准清华北大同济unsw厦大自动化所联合发布首个参数化三维资产生成评测榜单"></a>
+#### AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单
+摘要：Param3DBench：面向编程智能体的参数化三维资产评测体系
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517293.html)
 
 ## 延伸阅读
 
-- [2万+大学生涌入CANN开源社区搞开发](https://www.qbitai.com/2026/12/517230.html)
-- [00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力](https://www.qbitai.com/2026/12/517224.html)
-- [蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027](https://www.qbitai.com/2026/12/517194.html)
-- [百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山](https://www.qbitai.com/2026/12/517193.html)
-- [全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统](https://www.qbitai.com/2026/12/517161.html)
+- [国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！](https://www.qbitai.com/2026/12/517454.html)
+- [物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车](https://www.qbitai.com/2026/12/517395.html)
+- [国产超节点，“旗舰”来了！](https://www.qbitai.com/2026/12/517388.html)
+- [阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应](https://www.qbitai.com/2026/12/517377.html)
+- [倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了](https://www.qbitai.com/2026/12/517350.html)
