@@ -603,3 +603,5 @@
 - 2026-12-14｜刚刚，TRAE上线Agent Team：打工人的三省六部 → [查看](../posts/2026-12-14.md#刚刚trae上线agent-team打工人的三省六部)
 - 2026-12-14｜网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027 → [查看](../posts/2026-12-14.md#网易有道张艺ai产品竞争正在向意图入口前移语音交互将在未来两三年迎来关键拐点meet2027)
 - 2026-12-16｜AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单 → [查看](../posts/2026-12-16.md#ai-coding新基准清华北大同济unsw厦大自动化所联合发布首个参数化三维资产生成评测榜单)
+- 2026-12-16｜NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents → [查看](../posts/2026-12-16.md#nvidia-releases-nemotron-35-decision-an-open-8b-model-for-ai-agents)
+- 2026-12-16｜Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents → [查看](../posts/2026-12-16.md#alibaba-open-sources-openguardrail-an-evidence-gate-for-ai-agents)
