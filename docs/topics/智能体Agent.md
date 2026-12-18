@@ -605,3 +605,7 @@
 - 2026-12-16｜AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单 → [查看](../posts/2026-12-16.md#ai-coding新基准清华北大同济unsw厦大自动化所联合发布首个参数化三维资产生成评测榜单)
 - 2026-12-16｜NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents → [查看](../posts/2026-12-16.md#nvidia-releases-nemotron-35-decision-an-open-8b-model-for-ai-agents)
 - 2026-12-16｜Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents → [查看](../posts/2026-12-16.md#alibaba-open-sources-openguardrail-an-evidence-gate-for-ai-agents)
+- 2026-12-18｜CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises → [查看](../posts/2026-12-18.md#copilotkit-releases-openbot-a-free-grok-bot-alternative-for-enterprises)
+- 2026-12-18｜Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model → [查看](../posts/2026-12-18.md#perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model)
+- 2026-12-18｜Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection → [查看](../posts/2026-12-18.md#perplexity-ai-releases-guardian-1-decider-a-decision-model-for-security-detectio)
+- 2026-12-18｜NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents → [查看](../posts/2026-12-18.md#nvidia-releases-nemotron-35-decision-an-open-8b-model-for-ai-agents)

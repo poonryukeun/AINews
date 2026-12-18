@@ -4,7 +4,7 @@ title: "AI 资讯博客 - 今日更新"
 
 # AI 资讯博客
 
-> ✅ **2026-12-17** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
+> ✅ **2026-12-18** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
 > 
 > 每日自动更新，聚合 AI 领域重要资讯。
 
@@ -13,63 +13,23 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 今日要点
 
-- 李连杰，已经在用Seedance 2.6了！（量子位 QbitAI）
-- 花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打（量子位 QbitAI）
-- 百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA（量子位 QbitAI）
-- AI迈向持续在线，模思智能发布MOSS-Live 1.1（量子位 QbitAI）
-- 华为云携手任意门、元汐发布多场景交互AI硬件解决方案（量子位 QbitAI）
-- OpenAI Skydive刚发就被逆向！GitHub光速6.3k星（量子位 QbitAI）
-- 刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发（量子位 QbitAI）
-- 别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027（量子位 QbitAI）
+- These 10 charts show what changed in AI in 2026（MIT Technology Review AI）
+- Bots have taken over the internet. The data confirms it（MIT Technology Review AI）
+- Modernizing enterprise infrastructure for AI（MIT Technology Review AI）
+- Making data security an advantage in the AI era（MIT Technology Review AI）
+- CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises（MarkTechPost）
+- Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model（MarkTechPost）
+- TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support（MarkTechPost）
+- Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection（MarkTechPost）
 
 ## 主题速览
 
 ### 产品与应用
 
-<a id="李连杰已经在用seedance-26了"></a>
-#### 李连杰，已经在用Seedance 2.6了！
-摘要：用上了5年前的芯片
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517567.html)
-
-<a id="花钱实测完谷歌nano-banana-3拆图层抱歉这次还是国产更能打"></a>
-#### 花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打
-摘要：早4个月的RabbitVis：能拆122层，还省一半钱
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517585.html)
-
-<a id="百曜科技亮出ai虚拟细胞登月计划打造生命科学版eda"></a>
-#### 百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA
-摘要：AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517538.html)
-
-<a id="ai迈向持续在线模思智能发布moss-live-11"></a>
-#### AI迈向持续在线，模思智能发布MOSS-Live 1.1
-摘要：模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517531.html)
-
-<a id="华为云携手任意门元汐发布多场景交互ai硬件解决方案"></a>
-#### 华为云携手任意门、元汐发布多场景交互AI硬件解决方案
-摘要：多场景交互AI硬件解决方案发布
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517527.html)
-
-<a id="openai-skydive刚发就被逆向github光速63k星"></a>
-#### OpenAI Skydive刚发就被逆向！GitHub光速6.3k星
-摘要：怎么开的？没准你也能自己搓一个
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517519.html)
-
-<a id="别再死磕参数规模了facemind钱金阳大模型scaling正转向计算深度-meet2027"></a>
-#### 别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027
-摘要：重塑算力分配
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517503.html)
-
-<a id="国产ai用代码重建了整个卢浮宫居然还是个flash模型"></a>
-#### 国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！
-摘要：商汤SenseNova 6.9 Flash
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517454.html)
-
-<a id="物理ai撞墙群核用机器狗3d高斯爆改数据流水线硅谷巨头排队上车"></a>
-#### 物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车
-摘要：世界模型不必二选一，群核开始批量生产机器人训练教材。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517395.html)
+<a id="these-10-charts-show-what-changed-in-ai-in-2026"></a>
+#### These 10 charts show what changed in AI in 2026
+摘要：It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)
 
 <a id="bots-have-taken-over-the-internet-the-data-confirms-it"></a>
 #### Bots have taken over the internet. The data confirms it
@@ -81,17 +41,37 @@ title: "AI 资讯博客 - 今日更新"
 摘要：For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.
 来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/)
 
+<a id="typesafe-ai-releases-jev-116-decision-model-with-24-month-support"></a>
+#### TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support
+摘要：TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on 
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/)
+
 <a id="best-ai-decision-models-in-2026-10-models-ranked-and-compared"></a>
 #### Best AI Decision Models in 2026: 10 Models Ranked and Compared
 摘要：We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on Mark
 来源：[MarkTechPost](https://www.marktechpost.com/2026/12/16/best-ai-decision-models/)
 
+<a id="google-releases-lyria-4-music-model-with-stem-edits-and-5-minute-songs"></a>
+#### Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs
+摘要：Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPo
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/)
+
+<a id="announcements"></a>
+#### Announcements
+摘要：（无摘要）
+来源：[Anthropic News](https://www.anthropic.com/news/announcements)
+
+<a id="joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptographywere"></a>
+#### Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with Open
+摘要：（无摘要）
+来源：[Anthropic News](https://www.anthropic.com/news/joint-statement-cryptography)
+
 ### 多模态
 
-<a id="ai-taught-robots-to-think-now-they-need-to-learn-to-move"></a>
-#### AI taught robots to think. Now they need to learn to move.
-摘要：Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)
+<a id="google-releases-gemini-decision-2-a-multimodal-model-scoring-79-on-aa"></a>
+#### Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA
+摘要：Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/)
 
 ### 安全与对齐
 
@@ -100,12 +80,39 @@ title: "AI 资讯博客 - 今日更新"
 摘要：From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m
 来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/)
 
-### 训练与推理优化
+<a id="perplexity-ai-releases-guardian-1-decider-a-decision-model-for-security-detectio"></a>
+#### Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection
+摘要：Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security D
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/)
 
-<a id="刚刚openai自研芯片推理性能超过英伟达gpt参与研发"></a>
-#### 刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发
-摘要：“每瓦吞吐量就是收入。”
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/517511.html)
+<a id="updating-the-alignment-and-ai-rd-risk-assessments-from-our-august-risk-reportwer"></a>
+#### Updating the alignment and AI R&D risk assessments from our August Risk ReportWe’re publishing two updates to our August
+摘要：（无摘要）
+来源：[Anthropic News](https://www.anthropic.com/news/risk-report-updates)
+
+### 智能体Agent
+
+<a id="copilotkit-releases-openbot-a-free-grok-bot-alternative-for-enterprises"></a>
+#### CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises
+摘要：CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises ap
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/)
+
+<a id="perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model"></a>
+#### Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model
+摘要：Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/)
+
+<a id="perplexity-ai-releases-guardian-1-decider-a-decision-model-for-security-detectio"></a>
+#### Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection
+摘要：Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security D
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/)
+
+<a id="nvidia-releases-nemotron-35-decision-an-open-8b-model-for-ai-agents"></a>
+#### NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents
+摘要：NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on Mar
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/)
+
+### 训练与推理优化
 
 <a id="making-data-security-an-advantage-in-the-ai-era"></a>
 #### Making data security an advantage in the AI era
@@ -114,8 +121,8 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 延伸阅读
 
-- [李连杰，已经在用Seedance 2.6了！](https://www.qbitai.com/2026/12/517567.html)
-- [花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打](https://www.qbitai.com/2026/12/517585.html)
-- [百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA](https://www.qbitai.com/2026/12/517538.html)
-- [AI迈向持续在线，模思智能发布MOSS-Live 1.1](https://www.qbitai.com/2026/12/517531.html)
-- [华为云携手任意门、元汐发布多场景交互AI硬件解决方案](https://www.qbitai.com/2026/12/517527.html)
+- [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)
+- [Bots have taken over the internet. The data confirms it](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/)
+- [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/)
+- [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/)
+- [CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises](https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/)
