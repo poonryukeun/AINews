@@ -609,3 +609,6 @@
 - 2026-12-18｜Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model → [查看](../posts/2026-12-18.md#perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model)
 - 2026-12-18｜Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection → [查看](../posts/2026-12-18.md#perplexity-ai-releases-guardian-1-decider-a-decision-model-for-security-detectio)
 - 2026-12-18｜NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents → [查看](../posts/2026-12-18.md#nvidia-releases-nemotron-35-decision-an-open-8b-model-for-ai-agents)
+- 2026-12-19｜对话陈安妮：搞破产了都要做仿生Agent → [查看](../posts/2026-12-19.md#对话陈安妮搞破产了都要做仿生agent)
+- 2026-12-19｜Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute → [查看](../posts/2026-12-19.md#meta-releases-muse-realtime-voice-speech-to-speech-model-at-002-per-minute)
+- 2026-12-19｜Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To → [查看](../posts/2026-12-19.md#leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to)
