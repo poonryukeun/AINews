@@ -612,3 +612,6 @@
 - 2026-12-19｜对话陈安妮：搞破产了都要做仿生Agent → [查看](../posts/2026-12-19.md#对话陈安妮搞破产了都要做仿生agent)
 - 2026-12-19｜Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute → [查看](../posts/2026-12-19.md#meta-releases-muse-realtime-voice-speech-to-speech-model-at-002-per-minute)
 - 2026-12-19｜Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To → [查看](../posts/2026-12-19.md#leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to)
+- 2026-12-20｜对话陈安妮：搞破产了都要做仿生Agent → [查看](../posts/2026-12-20.md#对话陈安妮搞破产了都要做仿生agent)
+- 2026-12-20｜Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour → [查看](../posts/2026-12-20.md#inworld-ai-releases-realtime-stt-15-58-ms-speech-to-text-at-010-an-hour)
+- 2026-12-20｜Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute → [查看](../posts/2026-12-20.md#meta-releases-muse-realtime-voice-speech-to-speech-model-at-002-per-minute)
