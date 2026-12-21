@@ -615,3 +615,8 @@
 - 2026-12-20｜对话陈安妮：搞破产了都要做仿生Agent → [查看](../posts/2026-12-20.md#对话陈安妮搞破产了都要做仿生agent)
 - 2026-12-20｜Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour → [查看](../posts/2026-12-20.md#inworld-ai-releases-realtime-stt-15-58-ms-speech-to-text-at-010-an-hour)
 - 2026-12-20｜Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute → [查看](../posts/2026-12-20.md#meta-releases-muse-realtime-voice-speech-to-speech-model-at-002-per-minute)
+- 2026-12-21｜论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得 → [查看](../posts/2026-12-21.md#论文被引超10万次普林斯顿教授刘壮开源10年顶会写作心得)
+- 2026-12-21｜Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model → [查看](../posts/2026-12-21.md#prime-intellect-releases-intellect-4-a-284b-open-weight-agent-model)
+- 2026-12-21｜Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra → [查看](../posts/2026-12-21.md#best-ai-agent-frameworks-in-2026-langgraph-openai-agents-sdk-pydantic-ai-mastra)
+- 2026-12-21｜Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning → [查看](../posts/2026-12-21.md#google-research-unveils-model-specializer-for-agentic-llm-fine-tuning)
+- 2026-12-21｜Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour → [查看](../posts/2026-12-21.md#inworld-ai-releases-realtime-stt-15-58-ms-speech-to-text-at-010-an-hour)
