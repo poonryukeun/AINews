@@ -4,7 +4,7 @@ title: "AI 资讯博客 - 今日更新"
 
 # AI 资讯博客
 
-> ✅ **2026-12-21** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
+> ✅ **2026-12-22** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
 > 
 > 每日自动更新，聚合 AI 领域重要资讯。
 
@@ -13,70 +13,78 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 今日要点
 
-- 端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027（量子位 QbitAI）
-- 华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！（量子位 QbitAI）
-- 乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车（量子位 QbitAI）
-- 马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速（量子位 QbitAI）
-- 多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027（量子位 QbitAI）
-- 4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手（量子位 QbitAI）
-- 论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得（量子位 QbitAI）
-- 从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式（量子位 QbitAI）
+- 国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）（量子位 QbitAI）
+- 2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长（量子位 QbitAI）
+- 2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！（量子位 QbitAI）
+- 《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓（量子位 QbitAI）
+- 报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？（量子位 QbitAI）
+- 元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场（量子位 QbitAI）
+- 魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车（量子位 QbitAI）
+- Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座（量子位 QbitAI）
 
 ## 主题速览
 
 ### 产品与应用
 
-<a id="端侧ai撞线前夜已至-面壁姚远meet2027"></a>
-#### 端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027
-摘要：模型与硬件的协同边界，正在被重新定义
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518200.html)
+<a id="国产ai音乐年末杀回全球第一我拿它把ai圈一整年的瓜做成了专辑doge"></a>
+#### 国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）
+摘要：奥特曼&#038;达里奥专属小情歌笑拉了
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518730.html)
 
-<a id="华为盘古重写三大核心算子昇腾上最高加速35倍全开源了"></a>
-#### 华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！
-摘要：从算得更少转向硬件代价最小
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518186.html)
+<a id="2026节点鲲鹏榜正式揭晓十大榜单见证中国商业新增长"></a>
+#### 2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长
+摘要：（无摘要）
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518713.html)
 
-<a id="乐ai入侵服务器半路去玩游戏gptclaudeqwen都翻车"></a>
-#### 乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车
-摘要：俄罗斯方块专治顶级AI
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518072.html)
+<a id="2027节点增长大会成功举办ai如何重构增长20余位嘉宾给出答案"></a>
+#### 2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！
+摘要：12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518701.html)
 
-<a id="马斯克李飞飞齐刷屏openai早期捕手神文预警2027年ai将10倍加速"></a>
-#### 马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速
-摘要：按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518024.html)
+<a id="中国具身智能商业化报告2026发布五大年度科技榜单揭晓"></a>
+#### 《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓
+摘要：12月19日，“迈向2027：科技品牌之夜”活动在北京举行。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518693.html)
 
-<a id="4s店炼完直接进客厅赛力斯造了台真能过日子的物理ai助手"></a>
-#### 4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手
-摘要：一方客厅养一方机器人，专治买完吃灰
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518025.html)
+<a id="报告万亿市场实际收入38亿具身智能的泡沫挤到哪一步了"></a>
+#### 报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？
+摘要：12月19日，“迈向2027：科技品牌之夜”活动在北京举行。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518687.html)
 
-<a id="从世界预测到自主进化优必选-thinker-rsi-构建机器人持续学习与自我进化新范式"></a>
-#### 从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式
-摘要：优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518015.html)
+<a id="元戎新一代robotaxi启动示范运营规模化量产优势加速拓展全球市场"></a>
+#### 元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场
+摘要：近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518584.html)
 
-<a id="a社对外限速对内放行下一代opus不许外人用于大模型预训练"></a>
-#### A社对外限速对内放行，下一代Opus不许外人用于大模型预训练
-摘要：A社禁止外人用Claude研究预训练，自家模型却不受限
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518018.html)
+<a id="魏牌混合固液超充电池上车2698万元起自燃报废赔新车"></a>
+#### 魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车
+摘要：座舱和辅助驾驶，各配一套VLA
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518576.html)
 
-<a id="清华数学系退学转码做3a他带着1个亿逐梦游戏圈"></a>
-#### 清华数学系退学转码做3A，他带着1个亿逐梦游戏圈
-摘要：想成为死前发财的游戏界梵高。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518011.html)
+<a id="claude-56连发两弹编程双超gpt-63-astra重夺基模王座"></a>
+#### Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座
+摘要：圣诞额度最高翻倍
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518477.html)
 
-<a id="mixture-of-experts-explained-why-a-11t-model-only-uses-55b-parameters"></a>
-#### Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters
-摘要：A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared firs
-来源：[MarkTechPost](https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/)
+<a id="砸钱买算力不如把ai当员工养中欧国际工商学院方跃破解企业ai转型难题meet2027"></a>
+#### 砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027
+摘要：“把AI当外挂换不来生产力”
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518444.html)
 
-### 多模态
+<a id="参数砍半能力反升紫东太初开源4b具身新王一脑多形真机稳了"></a>
+#### 参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了
+摘要：聚焦物理世界感知和本体控制
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518393.html)
 
-<a id="多模态大模型如何重塑科学研究紫东太初给出ai4s新实践meet2027"></a>
-#### 多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027
-摘要：科学大模型正在突破人类感知极限
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518027.html)
+<a id="why-biologists-sense-an-ai-reckoning-ahead"></a>
+#### Why biologists sense an AI reckoning ahead
+摘要：This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate
+来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)
+
+<a id="announcements"></a>
+#### Announcements
+摘要：（无摘要）
+来源：[Anthropic News](https://www.anthropic.com/news/announcements)
 
 ### 安全与对齐
 
@@ -86,11 +94,6 @@ title: "AI 资讯博客 - 今日更新"
 来源：[MarkTechPost](https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/)
 
 ### 智能体Agent
-
-<a id="论文被引超10万次普林斯顿教授刘壮开源10年顶会写作心得"></a>
-#### 论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得
-摘要：还在被写论文折磨的朋友，速速带上自家Agent来偷师！！
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/518022.html)
 
 <a id="prime-intellect-releases-intellect-4-a-284b-open-weight-agent-model"></a>
 #### Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model
@@ -107,15 +110,10 @@ title: "AI 资讯博客 - 今日更新"
 摘要：Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appe
 来源：[MarkTechPost](https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/)
 
-<a id="inworld-ai-releases-realtime-stt-15-58-ms-speech-to-text-at-010-an-hour"></a>
-#### Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour
-摘要：Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared fi
-来源：[MarkTechPost](https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/)
-
 ## 延伸阅读
 
-- [端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027](https://www.qbitai.com/2026/12/518200.html)
-- [华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！](https://www.qbitai.com/2026/12/518186.html)
-- [乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车](https://www.qbitai.com/2026/12/518072.html)
-- [马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速](https://www.qbitai.com/2026/12/518024.html)
-- [多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027](https://www.qbitai.com/2026/12/518027.html)
+- [国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）](https://www.qbitai.com/2026/12/518730.html)
+- [2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长](https://www.qbitai.com/2026/12/518713.html)
+- [2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！](https://www.qbitai.com/2026/12/518701.html)
+- [《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓](https://www.qbitai.com/2026/12/518693.html)
+- [报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？](https://www.qbitai.com/2026/12/518687.html)

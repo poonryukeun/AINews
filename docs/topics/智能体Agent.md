@@ -620,3 +620,6 @@
 - 2026-12-21｜Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra → [查看](../posts/2026-12-21.md#best-ai-agent-frameworks-in-2026-langgraph-openai-agents-sdk-pydantic-ai-mastra)
 - 2026-12-21｜Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning → [查看](../posts/2026-12-21.md#google-research-unveils-model-specializer-for-agentic-llm-fine-tuning)
 - 2026-12-21｜Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour → [查看](../posts/2026-12-21.md#inworld-ai-releases-realtime-stt-15-58-ms-speech-to-text-at-010-an-hour)
+- 2026-12-22｜Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model → [查看](../posts/2026-12-22.md#prime-intellect-releases-intellect-4-a-284b-open-weight-agent-model)
+- 2026-12-22｜Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra → [查看](../posts/2026-12-22.md#best-ai-agent-frameworks-in-2026-langgraph-openai-agents-sdk-pydantic-ai-mastra)
+- 2026-12-22｜Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning → [查看](../posts/2026-12-22.md#google-research-unveils-model-specializer-for-agentic-llm-fine-tuning)
