@@ -623,3 +623,4 @@
 - 2026-12-22｜Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model → [查看](../posts/2026-12-22.md#prime-intellect-releases-intellect-4-a-284b-open-weight-agent-model)
 - 2026-12-22｜Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra → [查看](../posts/2026-12-22.md#best-ai-agent-frameworks-in-2026-langgraph-openai-agents-sdk-pydantic-ai-mastra)
 - 2026-12-22｜Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning → [查看](../posts/2026-12-22.md#google-research-unveils-model-specializer-for-agentic-llm-fine-tuning)
+- 2026-12-24｜SIMAAn agent that plays, reasons, and learns with you → [查看](../posts/2026-12-24.md#simaan-agent-that-plays-reasons-and-learns-with-you)
