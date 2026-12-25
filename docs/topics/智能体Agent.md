@@ -624,3 +624,7 @@
 - 2026-12-22｜Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra → [查看](../posts/2026-12-22.md#best-ai-agent-frameworks-in-2026-langgraph-openai-agents-sdk-pydantic-ai-mastra)
 - 2026-12-22｜Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning → [查看](../posts/2026-12-22.md#google-research-unveils-model-specializer-for-agentic-llm-fine-tuning)
 - 2026-12-24｜SIMAAn agent that plays, reasons, and learns with you → [查看](../posts/2026-12-24.md#simaan-agent-that-plays-reasons-and-learns-with-you)
+- 2026-12-25｜OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了 → [查看](../posts/2026-12-25.md#openai曝光ai婚礼内幕写中文情书办仙侠婚礼首席科学家也去搂席了)
+- 2026-12-25｜AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台 → [查看](../posts/2026-12-25.md#ai4s卷起主观能动性北大系团队推出科研personal-agent-fili一路从论文追踪干到实验台)
+- 2026-12-25｜Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost → [查看](../posts/2026-12-25.md#microsoft-releases-agensh-15-16-coding-agents-beat-1-at-lower-cost)
+- 2026-12-25｜Google Releases Gemini Helium: 1M Context at $1.50/$7.50 → [查看](../posts/2026-12-25.md#google-releases-gemini-helium-1m-context-at-150750)
