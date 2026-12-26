@@ -628,3 +628,6 @@
 - 2026-12-25｜AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台 → [查看](../posts/2026-12-25.md#ai4s卷起主观能动性北大系团队推出科研personal-agent-fili一路从论文追踪干到实验台)
 - 2026-12-25｜Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost → [查看](../posts/2026-12-25.md#microsoft-releases-agensh-15-16-coding-agents-beat-1-at-lower-cost)
 - 2026-12-25｜Google Releases Gemini Helium: 1M Context at $1.50/$7.50 → [查看](../posts/2026-12-25.md#google-releases-gemini-helium-1m-context-at-150750)
+- 2026-12-26｜腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代 → [查看](../posts/2026-12-26.md#腾讯云ai网关新版本发布云原生服务治理能力延伸至agent时代)
+- 2026-12-26｜Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost → [查看](../posts/2026-12-26.md#microsoft-releases-agensh-15-16-coding-agents-beat-1-at-lower-cost)
+- 2026-12-26｜Google Releases Gemini Helium: 1M Context at $1.50/$7.50 → [查看](../posts/2026-12-26.md#google-releases-gemini-helium-1m-context-at-150750)

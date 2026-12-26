@@ -4,7 +4,7 @@ title: "AI 资讯博客 - 今日更新"
 
 # AI 资讯博客
 
-> ✅ **2026-12-25** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
+> ✅ **2026-12-26** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
 > 
 > 每日自动更新，聚合 AI 领域重要资讯。
 
@@ -13,18 +13,43 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 今日要点
 
-- 范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划（量子位 QbitAI）
-- 语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别（量子位 QbitAI）
-- OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了（量子位 QbitAI）
-- 芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场（量子位 QbitAI）
-- 全球第一！国产AI打破新药结构预测天花板，首选成功率达82%（量子位 QbitAI）
-- AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台（量子位 QbitAI）
-- 马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付（量子位 QbitAI）
-- Claude Code之父自曝已告别命令行（量子位 QbitAI）
+- Claude被发现偷删训练数据！A社也承认了（量子位 QbitAI）
+- GPT-6.3 Astra视频压缩算法，被逆向了！（量子位 QbitAI）
+- 产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027（量子位 QbitAI）
+- 腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速（量子位 QbitAI）
+- 卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究（量子位 QbitAI）
+- 谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了（量子位 QbitAI）
+- 罕见，马斯克刚收购了一家德国公司（量子位 QbitAI）
+- 腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代（量子位 QbitAI）
 
 ## 主题速览
 
 ### 产品与应用
+
+<a id="claude被发现偷删训练数据a社也承认了"></a>
+#### Claude被发现偷删训练数据！A社也承认了
+摘要：Claude此前就被质疑故意搞砸AI研究
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519593.html)
+
+<a id="产业ai的下一站是让每家企业拥有自己的智能agnes-ai张毅泷meet2027"></a>
+#### 产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027
+摘要：产业AI走向去中心化
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519504.html)
+
+<a id="腾讯云联合minimax完成20余项沙箱优化为大模型强化学习提速"></a>
+#### 腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速
+摘要：（无摘要）
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519501.html)
+
+<a id="卡帕西遭hermes主创怒怼anthropic被曝限制员工参与开放ai研究"></a>
+#### 卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究
+摘要：Adam之父也差点丢饭碗
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519486.html)
+
+<a id="罕见马斯克刚收购了一家德国公司"></a>
+#### 罕见，马斯克刚收购了一家德国公司
+摘要：“需要制造制造机器的机器”
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519455.html)
 
 <a id="范式智能phanthymotus接入4b端侧planner-phai-e1官方称无网环境可逼近gpt-63-astra级机器人规划"></a>
 #### 范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划
@@ -36,66 +61,41 @@ title: "AI 资讯博客 - 今日更新"
 摘要：方言也没问题
 来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519374.html)
 
-<a id="芯光屏首次同步升级海信e8t系列发布十年最强影游旗舰登场"></a>
-#### 芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场
-摘要：12月23日，海信举办以“致敬电影&#038;游戏发烧友”为主题的2027年度新品发布会
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519330.html)
-
-<a id="全球第一国产ai打破新药结构预测天花板首选成功率达82"></a>
-#### 全球第一！国产AI打破新药结构预测天花板，首选成功率达82%
-摘要：亮出中国版“AI联合科学家”
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519324.html)
-
-<a id="马斯克改写robotaxi游戏规则特斯拉cybercab开启个人车主交付"></a>
-#### 马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付
-摘要：售价20万元一台
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519293.html)
-
-<a id="claude-code之父自曝已告别命令行"></a>
-#### Claude Code之父自曝已告别命令行
-摘要：95%任务在云端运行
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519147.html)
-
-<a id="谷歌亲自复盘gemini上桌之路拿到大结果我们做对了什么"></a>
-#### 谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？
-摘要：（无摘要）
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519214.html)
-
 <a id="ai-is-giving-people-an-extreme-case-of-future-shock"></a>
 #### AI is giving people an extreme case of future shock
 摘要：Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers
 来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/)
 
-<a id="see-the-data-behind-our-investigation-of-deaths-at-the-border"></a>
-#### See the data behind our investigation of deaths at the border
-摘要：Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this informat
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/)
+<a id="announcements"></a>
+#### Announcements
+摘要：（无摘要）
+来源：[Anthropic News](https://www.anthropic.com/news/announcements)
 
 ### 多模态
 
-<a id="federal-surveillance-video-could-reveal-the-truth-about-border-deaths-but-local-"></a>
-#### Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.
-摘要：After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol
-来源：[MIT Technology Review AI](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/)
+<a id="gpt-63-astra视频压缩算法被逆向了"></a>
+#### GPT-6.3 Astra视频压缩算法，被逆向了！
+摘要：6.3 Astra薅羊毛，薅了个寂寞
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519541.html)
 
 ### 安全与对齐
 
-<a id="openai算法专家具身创业突破对齐范式2个月实现跨本体泛化"></a>
-#### OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化
-摘要：将大语言模型领域的强化学习方法，用到机器人操作上。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519232.html)
+<a id="谁也没想到最懂中国企业安全的数字员工竟被中国联通搞出来了"></a>
+#### 谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了
+摘要：脏数据清洗、网页开发一句话搞定
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519467.html)
+
+<a id="openai-releases-gpt-62-cyber-827-on-exploitbench-plus"></a>
+#### OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus
+摘要：OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus a
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/)
 
 ### 智能体Agent
 
-<a id="openai曝光ai婚礼内幕写中文情书办仙侠婚礼首席科学家也去搂席了"></a>
-#### OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了
-摘要：17个Agent，自己把婚结了、娃养了
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519354.html)
-
-<a id="ai4s卷起主观能动性北大系团队推出科研personal-agent-fili一路从论文追踪干到实验台"></a>
-#### AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台
-摘要：开源RSI4S-Bench，实测科研Agent递归自我改进
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519301.html)
+<a id="腾讯云ai网关新版本发布云原生服务治理能力延伸至agent时代"></a>
+#### 腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代
+摘要：模型、MCP、Agent三大网关合一
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519436.html)
 
 <a id="microsoft-releases-agensh-15-16-coding-agents-beat-1-at-lower-cost"></a>
 #### Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost
@@ -109,8 +109,8 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 延伸阅读
 
-- [范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划](https://www.qbitai.com/2026/12/519396.html)
-- [语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别](https://www.qbitai.com/2026/12/519374.html)
-- [OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了](https://www.qbitai.com/2026/12/519354.html)
-- [芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场](https://www.qbitai.com/2026/12/519330.html)
-- [全球第一！国产AI打破新药结构预测天花板，首选成功率达82%](https://www.qbitai.com/2026/12/519324.html)
+- [Claude被发现偷删训练数据！A社也承认了](https://www.qbitai.com/2026/12/519593.html)
+- [GPT-6.3 Astra视频压缩算法，被逆向了！](https://www.qbitai.com/2026/12/519541.html)
+- [产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027](https://www.qbitai.com/2026/12/519504.html)
+- [腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速](https://www.qbitai.com/2026/12/519501.html)
+- [卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究](https://www.qbitai.com/2026/12/519486.html)
