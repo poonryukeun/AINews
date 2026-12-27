@@ -631,3 +631,4 @@
 - 2026-12-26｜腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代 → [查看](../posts/2026-12-26.md#腾讯云ai网关新版本发布云原生服务治理能力延伸至agent时代)
 - 2026-12-26｜Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost → [查看](../posts/2026-12-26.md#microsoft-releases-agensh-15-16-coding-agents-beat-1-at-lower-cost)
 - 2026-12-26｜Google Releases Gemini Helium: 1M Context at $1.50/$7.50 → [查看](../posts/2026-12-26.md#google-releases-gemini-helium-1m-context-at-150750)
+- 2026-12-27｜From Decision Models to World Models: Top 20 AI Technologies of 2026 → [查看](../posts/2026-12-27.md#from-decision-models-to-world-models-top-20-ai-technologies-of-2026)
