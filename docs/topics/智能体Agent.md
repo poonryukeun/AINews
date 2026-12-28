@@ -632,3 +632,8 @@
 - 2026-12-26｜Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost → [查看](../posts/2026-12-26.md#microsoft-releases-agensh-15-16-coding-agents-beat-1-at-lower-cost)
 - 2026-12-26｜Google Releases Gemini Helium: 1M Context at $1.50/$7.50 → [查看](../posts/2026-12-26.md#google-releases-gemini-helium-1m-context-at-150750)
 - 2026-12-27｜From Decision Models to World Models: Top 20 AI Technologies of 2026 → [查看](../posts/2026-12-27.md#from-decision-models-to-world-models-top-20-ai-technologies-of-2026)
+- 2026-12-28｜暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness → [查看](../posts/2026-12-28.md#暴论claude-code之父多agent没涌现rag不如纯文本好框架都在狂删harness)
+- 2026-12-28｜下一代Agent想要打开世界的大门？得需要这把钥匙！ → [查看](../posts/2026-12-28.md#下一代agent想要打开世界的大门得需要这把钥匙)
+- 2026-12-28｜From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 → [查看](../posts/2026-12-28.md#from-full-duplex-models-to-voice-computer-use-top-12-voice-ai-technologies-of-20)
+- 2026-12-28｜Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more → [查看](../posts/2026-12-28.md#best-ai-code-review-tools-in-2026-cubic-copilot-coderabbit-qodo-and-more)
+- 2026-12-28｜From Decision Models to World Models: Top 20 AI Technologies of 2026 → [查看](../posts/2026-12-28.md#from-decision-models-to-world-models-top-20-ai-technologies-of-2026)
