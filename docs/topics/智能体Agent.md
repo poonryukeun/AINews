@@ -637,3 +637,5 @@
 - 2026-12-28｜From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 → [查看](../posts/2026-12-28.md#from-full-duplex-models-to-voice-computer-use-top-12-voice-ai-technologies-of-20)
 - 2026-12-28｜Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more → [查看](../posts/2026-12-28.md#best-ai-code-review-tools-in-2026-cubic-copilot-coderabbit-qodo-and-more)
 - 2026-12-28｜From Decision Models to World Models: Top 20 AI Technologies of 2026 → [查看](../posts/2026-12-28.md#from-decision-models-to-world-models-top-20-ai-technologies-of-2026)
+- 2026-12-29｜What Is MCP? How It Works, What It Costs and Where It Fails → [查看](../posts/2026-12-29.md#what-is-mcp-how-it-works-what-it-costs-and-where-it-fails)
+- 2026-12-29｜From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 → [查看](../posts/2026-12-29.md#from-full-duplex-models-to-voice-computer-use-top-12-voice-ai-technologies-of-20)
