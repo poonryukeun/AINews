@@ -639,3 +639,5 @@
 - 2026-12-28｜From Decision Models to World Models: Top 20 AI Technologies of 2026 → [查看](../posts/2026-12-28.md#from-decision-models-to-world-models-top-20-ai-technologies-of-2026)
 - 2026-12-29｜What Is MCP? How It Works, What It Costs and Where It Fails → [查看](../posts/2026-12-29.md#what-is-mcp-how-it-works-what-it-costs-and-where-it-fails)
 - 2026-12-29｜From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 → [查看](../posts/2026-12-29.md#from-full-duplex-models-to-voice-computer-use-top-12-voice-ai-technologies-of-20)
+- 2026-12-30｜DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代 → [查看](../posts/2026-12-30.md#deepseek才华埋昨天作者拒绝大睡今年来了好多华为卡感觉在人类黄金时代)
+- 2026-12-30｜What Is MCP? How It Works, What It Costs and Where It Fails → [查看](../posts/2026-12-30.md#what-is-mcp-how-it-works-what-it-costs-and-where-it-fails)

@@ -4,7 +4,7 @@ title: "AI 资讯博客 - 今日更新"
 
 # AI 资讯博客
 
-> ✅ **2026-12-29** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
+> ✅ **2026-12-30** | [查看所有文章](posts/index.md) | [按主题浏览](topics/index.md)
 > 
 > 每日自动更新，聚合 AI 领域重要资讯。
 
@@ -13,18 +13,43 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 今日要点
 
+- 视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重（量子位 QbitAI）
+- 用iPhone直接开发App，OpenAI新功能把Mac省了（量子位 QbitAI）
+- RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！（量子位 QbitAI）
+- DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代（量子位 QbitAI）
+- 刚刚，中国第一家年销百万的新势力诞生了（量子位 QbitAI）
+- 国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布（量子位 QbitAI）
+- 全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环（量子位 QbitAI）
 - 突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答（量子位 QbitAI）
-- openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本（量子位 QbitAI）
-- MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务（量子位 QbitAI）
-- 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案（量子位 QbitAI）
-- 20%任务吃掉80%Token预算！大模型算账指南来了（量子位 QbitAI）
-- OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求（量子位 QbitAI）
-- 给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！（量子位 QbitAI）
-- 谷歌70条AI使用技巧火了！有人靠一招年省2800元（量子位 QbitAI）
 
 ## 主题速览
 
 ### 产品与应用
+
+<a id="用iphone直接开发appopenai新功能把mac省了"></a>
+#### 用iPhone直接开发App，OpenAI新功能把Mac省了
+摘要：OpenAI又把编程门槛打下来了！
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/520014.html)
+
+<a id="roboscience机器科学发布dodopod咚咚包人人都能创造机器人新玩法免费开放"></a>
+#### RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！
+摘要：教机器人新本领，只需三步
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519999.html)
+
+<a id="刚刚中国第一家年销百万的新势力诞生了"></a>
+#### 刚刚，中国第一家年销百万的新势力诞生了
+摘要：在慢行业里做确定的事
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519965.html)
+
+<a id="国产算力筑基低空经济太初元碁助力三大低空技术成果在深发布"></a>
+#### 国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布
+摘要：（无摘要）
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519961.html)
+
+<a id="全球首个通用物理基础模型仿真提速1000倍打通设计仿真制造全闭环"></a>
+#### 全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环
+摘要：工业仿真迎来Scaling新维度
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519952.html)
 
 <a id="突发谷歌给gemini数学能力上锁碰这三条红线直接拒答"></a>
 #### 突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答
@@ -41,35 +66,10 @@ title: "AI 资讯博客 - 今日更新"
 摘要：通过一条可以持续数月的主对话，最多同时推进20项独立任务。
 来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519897.html)
 
-<a id="20任务吃掉80token预算大模型算账指南来了"></a>
-#### 20%任务吃掉80%Token预算！大模型算账指南来了
-摘要：Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519889.html)
-
-<a id="openai连发8篇论文又一千禧年难题被拿下宣称完整证明bsd猜想解题范围超原版要求"></a>
-#### OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求
-摘要：6天时间，从弱BSD干到强BSD
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519877.html)
-
-<a id="给汽车电池筛电解液给哈勃老照片提清晰度国产ai搞科研这么全能了"></a>
-#### 给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！
-摘要：（无摘要）
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519851.html)
-
-<a id="谷歌70条ai使用技巧火了有人靠一招年省2800元"></a>
-#### 谷歌70条AI使用技巧火了！有人靠一招年省2800元
-摘要：（无摘要）
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519825.html)
-
-<a id="中国药企正在探索的肾病方向被claude科研猜想曝光了"></a>
-#### 中国药企正在探索的肾病方向，被Claude科研猜想曝光了
-摘要：7款在研，1款上市，搭建肾病新药矩阵
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519838.html)
-
-<a id="刚刚ai解决马桶水溅屁股难题"></a>
-#### 刚刚，AI解决马桶水溅屁股难题
-摘要：（无摘要）
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519809.html)
+<a id="telegram-releases-tinyasr-a-34-mb-speech-recognition-model"></a>
+#### Telegram Releases TinyASR, a 34 MB Speech Recognition Model
+摘要：Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English. The post Telegram Releases TinyASR, a 34 MB Speech Recognition Model appeared first on MarkTechPost.
+来源：[MarkTechPost](https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/)
 
 <a id="what-is-a-token-factory-how-it-works-costs-and-limits"></a>
 #### What Is a Token Factory? How It Works, Costs and Limits
@@ -81,12 +81,14 @@ title: "AI 资讯博客 - 今日更新"
 摘要：A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model? How It Works, Best Models and Limits appeared
 来源：[MarkTechPost](https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/)
 
-### 安全与对齐
+### 多模态
 
-<a id="360首次起底打金攻击发布金融行业专项ai安全防护方案"></a>
-#### 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案
-摘要：企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。
-来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519893.html)
+<a id="视频模型新源神来了sandai开源magi-2放出全套代码权重"></a>
+#### 视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重
+摘要：国产算力快速适配
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/520025.html)
+
+### 安全与对齐
 
 <a id="google-deepmind-adds-cryptanalysis-safeguards-to-gemini-carbon-and-neon"></a>
 #### Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon
@@ -95,15 +97,15 @@ title: "AI 资讯博客 - 今日更新"
 
 ### 智能体Agent
 
+<a id="deepseek才华埋昨天作者拒绝大睡今年来了好多华为卡感觉在人类黄金时代"></a>
+#### DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代
+摘要：“Agent一天，地上一年”
+来源：[量子位 QbitAI](https://www.qbitai.com/2026/12/519988.html)
+
 <a id="what-is-mcp-how-it-works-what-it-costs-and-where-it-fails"></a>
 #### What Is MCP? How It Works, What It Costs and Where It Fails
 摘要：MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost.
 来源：[MarkTechPost](https://www.marktechpost.com/2026/12/28/what-is-mcp/)
-
-<a id="from-full-duplex-models-to-voice-computer-use-top-12-voice-ai-technologies-of-20"></a>
-#### From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026
-摘要：A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPos
-来源：[MarkTechPost](https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/)
 
 ### 训练与推理优化
 
@@ -114,8 +116,8 @@ title: "AI 资讯博客 - 今日更新"
 
 ## 延伸阅读
 
-- [突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答](https://www.qbitai.com/2026/12/519945.html)
-- [openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本](https://www.qbitai.com/2026/12/519915.html)
-- [MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务](https://www.qbitai.com/2026/12/519897.html)
-- [360首次起底“打金”攻击，发布金融行业专项AI安全防护方案](https://www.qbitai.com/2026/12/519893.html)
-- [20%任务吃掉80%Token预算！大模型算账指南来了](https://www.qbitai.com/2026/12/519889.html)
+- [视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重](https://www.qbitai.com/2026/12/520025.html)
+- [用iPhone直接开发App，OpenAI新功能把Mac省了](https://www.qbitai.com/2026/12/520014.html)
+- [RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！](https://www.qbitai.com/2026/12/519999.html)
+- [DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代](https://www.qbitai.com/2026/12/519988.html)
+- [刚刚，中国第一家年销百万的新势力诞生了](https://www.qbitai.com/2026/12/519965.html)
