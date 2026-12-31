@@ -641,3 +641,7 @@
 - 2026-12-29｜From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 → [查看](../posts/2026-12-29.md#from-full-duplex-models-to-voice-computer-use-top-12-voice-ai-technologies-of-20)
 - 2026-12-30｜DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代 → [查看](../posts/2026-12-30.md#deepseek才华埋昨天作者拒绝大睡今年来了好多华为卡感觉在人类黄金时代)
 - 2026-12-30｜What Is MCP? How It Works, What It Costs and Where It Fails → [查看](../posts/2026-12-30.md#what-is-mcp-how-it-works-what-it-costs-and-where-it-fails)
+- 2026-12-31｜周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系 → [查看](../posts/2026-12-31.md#周鸿祎智能体将成未来网络攻防主体360推出ai全自动防御体系)
+- 2026-12-31｜15 Best Agent Harnesses Compared: Same Model, Different Bill → [查看](../posts/2026-12-31.md#15-best-agent-harnesses-compared-same-model-different-bill)
+- 2026-12-31｜Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents → [查看](../posts/2026-12-31.md#google-cloud-open-sources-spannercg-a-code-graph-for-coding-agents)
+- 2026-12-31｜What Is an Agent Harness? How It Works, What It Costs and Where It Fails → [查看](../posts/2026-12-31.md#what-is-an-agent-harness-how-it-works-what-it-costs-and-where-it-fails)
