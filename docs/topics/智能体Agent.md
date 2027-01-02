@@ -649,3 +649,4 @@
 - 2027-01-01｜AI in 2027: What to Expect, and How We Got Here From 2020 → [查看](../posts/2027-01-01.md#ai-in-2027-what-to-expect-and-how-we-got-here-from-2020)
 - 2027-01-01｜15 Best Agent Harnesses Compared: Same Model, Different Bill → [查看](../posts/2027-01-01.md#15-best-agent-harnesses-compared-same-model-different-bill)
 - 2027-01-01｜Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents → [查看](../posts/2027-01-01.md#google-cloud-open-sources-spannercg-a-code-graph-for-coding-agents)
+- 2027-01-02｜AI in 2027: What to Expect, and How We Got Here From 2020 → [查看](../posts/2027-01-02.md#ai-in-2027-what-to-expect-and-how-we-got-here-from-2020)
